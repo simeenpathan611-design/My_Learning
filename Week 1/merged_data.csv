@@ -1,0 +1,4 @@
+CustomerID,Name,City,SaleID,Amount
+1,Alice,New York,101,250
+1,Alice,New York,103,300
+2,Bob,Los Angeles,102,150
